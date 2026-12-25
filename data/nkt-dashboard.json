@@ -1,75 +1,75 @@
 {
   "schema": 2,
-  "generatedAt": "2026-12-25T14:05:36.892Z",
+  "generatedAt": "2026-12-25T23:01:41.539Z",
   "source": "Chess.com PubAPI",
   "club": {
     "name": "Nashediyon Ki Toli - NKT",
     "slug": "nashediyon-ki-toli-nkt",
-    "memberCount": 983,
-    "dailyRating": 812,
+    "memberCount": 984,
+    "dailyRating": 811,
     "url": "https://www.chess.com/club/nashediyon-ki-toli-nkt"
   },
   "freshness": {
     "memberRoster": "Chess.com may cache public endpoint responses for up to 12 hours.",
-    "playerStatsProcessed": 974,
-    "playerStatsFailed": 9,
+    "playerStatsProcessed": 975,
+    "playerStatsFailed": 8,
     "membersTotal": 983
   },
   "recentMembers": [
     {
+      "username": "zoyi_01",
+      "joined": 1798248972
+    },
+    {
+      "username": "dreaming-obsidian",
+      "joined": 1798247321
+    },
+    {
       "username": "madliney",
       "joined": 1798168368
-    },
-    {
-      "username": "blue-spider-lilyx_x",
-      "joined": 1798145984
-    },
-    {
-      "username": "quireii",
-      "joined": 1798128650
     }
   ],
   "monthlyRace": {
     "month": "2026-12",
     "startedAt": "2026-12-01T02:29:58.889Z",
-    "eligibleCount": 215,
+    "eligibleCount": 219,
     "methodology": "Top three positive Rapid rating improvements from baselines collected within the first 12 hours of the first monthly run. A 24-hour observation period is required; missing or late Rapid baselines are excluded.",
     "rows": [
       {
         "rank": 1,
         "username": "divyansh_181818",
-        "ratingChange": 342,
+        "ratingChange": 313,
         "formats": {
-          "chess_rapid": 342
+          "chess_rapid": 313
         },
-        "games": 16,
+        "games": 17,
         "ratingType": "Rapid",
-        "rating": 1609,
+        "rating": 1580,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/551491687.bcba439c.200x200o.31f31d0e9f14.jpg"
       },
       {
         "rank": 2,
         "username": "starktv",
-        "ratingChange": 302,
+        "ratingChange": 254,
         "formats": {
-          "chess_rapid": 302
+          "chess_rapid": 254
         },
-        "games": 19,
+        "games": 12,
         "ratingType": "Rapid",
-        "rating": 1728,
+        "rating": 1680,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/89538640.a4200477.200x200o.f565fa284038.jpeg"
       },
       {
         "rank": 3,
-        "username": "jokerxharleyxidols",
-        "ratingChange": 235,
+        "username": "szachowaformula1",
+        "ratingChange": 242,
         "formats": {
-          "chess_rapid": 235
+          "chess_rapid": 242
         },
-        "games": 0,
+        "games": 4,
         "ratingType": "Rapid",
-        "rating": 1850,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/469499090.63d3e11c.200x200o.546cbacfa99e.jpg"
+        "rating": 1578,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/503009123.421a6dbc.200x200o.733497af4096.jpg"
       }
     ]
   },
@@ -79,227 +79,176 @@
     "rows": [
       {
         "username": "divyansh_181818",
-        "ratingChange": 342,
-        "games": 16,
+        "ratingChange": 313,
+        "games": 17,
         "wins": 8,
-        "losses": 7,
+        "losses": 8,
         "draws": 1,
-        "score": 62.9,
+        "score": 57.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 1,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/551491687.bcba439c.200x200o.31f31d0e9f14.jpg"
       },
       {
-        "username": "starktv",
-        "ratingChange": 302,
-        "games": 19,
-        "wins": 11,
-        "losses": 8,
-        "draws": 0,
-        "score": 59.2,
+        "username": "szachowaformula1",
+        "ratingChange": 242,
+        "games": 4,
+        "wins": 2,
+        "losses": 1,
+        "draws": 1,
+        "score": 46.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 2,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/89538640.a4200477.200x200o.f565fa284038.jpeg"
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/503009123.421a6dbc.200x200o.733497af4096.jpg"
       },
       {
-        "username": "chrissroodrriggance",
-        "ratingChange": 226,
-        "games": 23,
-        "wins": 11,
-        "losses": 12,
-        "draws": 0,
-        "score": 48,
+        "username": "starktv",
+        "ratingChange": 254,
+        "games": 12,
+        "wins": 3,
+        "losses": 5,
+        "draws": 4,
+        "score": 44.4,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 3,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg"
-      },
-      {
-        "username": "yaseaka",
-        "ratingChange": 0,
-        "games": 104,
-        "wins": 54,
-        "losses": 47,
-        "draws": 3,
-        "score": 42.8,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 4,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/340719075.1540e082.200x200o.09ee5e8a7834.jpg",
-        "displayName": "Yashika"
-      },
-      {
-        "username": "karandasari",
-        "ratingChange": 188,
-        "games": 13,
-        "wins": 6,
-        "losses": 6,
-        "draws": 1,
-        "score": 38.8,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 5,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/363045461.f0bf1607.200x200o.25e387e06c0d.jpg",
-        "displayName": "Karan Dasari"
-      },
-      {
-        "username": "celvagio",
-        "ratingChange": 152,
-        "games": 1,
-        "wins": 1,
-        "losses": 0,
-        "draws": 0,
-        "score": 37.6,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 6,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/498458081.9719a97a.200x200o.e31b371b98a9.jpg"
-      },
-      {
-        "username": "sghirlag",
-        "ratingChange": 135,
-        "games": 1,
-        "wins": 1,
-        "losses": 0,
-        "draws": 0,
-        "score": 35.1,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 7,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/522742255.7c89e7bc.200x200o.6bc8509e549a.jpg",
-        "displayName": "Sghir Laagoubi"
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/89538640.a4200477.200x200o.f565fa284038.jpeg"
       },
       {
         "username": "jokerxharleyxidols",
         "ratingChange": 235,
-        "games": 0,
-        "wins": 0,
-        "losses": 0,
+        "games": 6,
+        "wins": 2,
+        "losses": 4,
         "draws": 0,
-        "score": 34.4,
+        "score": 42.6,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 8,
+        "rank": 4,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/469499090.63d3e11c.200x200o.546cbacfa99e.jpg"
       },
       {
-        "username": "rexsaurs",
-        "ratingChange": 120,
-        "games": 4,
-        "wins": 4,
-        "losses": 0,
-        "draws": 0,
-        "score": 33.9,
+        "username": "mitros1973",
+        "ratingChange": null,
+        "games": 3597,
+        "wins": 1768,
+        "losses": 1684,
+        "draws": 145,
+        "score": 42.4,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 9,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/122345234.674c44c5.200x200o.10caa8fa7375.jpg",
-        "displayName": "Shivam Khandelwal"
+        "rank": 5,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/10458924.0a1aa35a.200x200o.c8987fd0c31d.jpg",
+        "displayName": "Mitros Tziavaras"
       },
       {
-        "username": "szachowaformula1",
-        "ratingChange": 227,
-        "games": 0,
-        "wins": 0,
-        "losses": 0,
-        "draws": 0,
-        "score": 33.2,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 10,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/503009123.421a6dbc.200x200o.733497af4096.jpg"
-      },
-      {
-        "username": "emir_yoel",
-        "ratingChange": -15,
-        "games": 79,
-        "wins": 29,
-        "losses": 50,
-        "draws": 0,
-        "score": 32.1,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 11,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/202119843.e5f71caf.200x200o.4deda839907f.jpg"
-      },
-      {
-        "username": "fredu",
-        "ratingChange": 109,
-        "games": 8,
-        "wins": 6,
+        "username": "chrissroodrriggance",
+        "ratingChange": 226,
+        "games": 3,
+        "wins": 1,
         "losses": 2,
         "draws": 0,
-        "score": 29.9,
+        "score": 41.1,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 12,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/60206914.f8bca2a7.200x200o.74576b742989.png",
-        "displayName": "Alfredo Gonçalves"
+        "rank": 6,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg"
       },
       {
-        "username": "icelandair71",
-        "ratingChange": 94,
-        "games": 1,
-        "wins": 1,
+        "username": "fischer_incarnated",
+        "ratingChange": 150,
+        "games": 2,
+        "wins": 2,
         "losses": 0,
         "draws": 0,
-        "score": 29.1,
+        "score": 39,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 13,
-        "avatar": null
+        "rank": 7,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/536947485.f30b0dc0.200x200o.3f1e27fbb4f7.jpg"
       },
       {
-        "username": "jazzworld",
-        "ratingChange": 105,
-        "games": 20,
-        "wins": 8,
-        "losses": 10,
-        "draws": 2,
-        "score": 28.1,
+        "username": "karandasari",
+        "ratingChange": 188,
+        "games": 36,
+        "wins": 19,
+        "losses": 17,
+        "draws": 0,
+        "score": 38.3,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 14,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/360941737.f6879312.200x200o.563581a1ea02.jpg"
+        "rank": 8,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/363045461.f0bf1607.200x200o.25e387e06c0d.jpg",
+        "displayName": "Karan Dasari"
+      },
+      {
+        "username": "jemspotter",
+        "ratingChange": 144,
+        "games": 3,
+        "wins": 3,
+        "losses": 0,
+        "draws": 0,
+        "score": 38,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 9,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/302319343.e8ee0f9d.200x200o.2c5e59cc7414.jpg",
+        "displayName": "easy tech"
       },
       {
         "username": "sandeeplamichhane-nepal",
-        "ratingChange": 108,
-        "games": 7,
-        "wins": 4,
-        "losses": 3,
+        "ratingChange": 116,
+        "games": 3,
+        "wins": 3,
+        "losses": 0,
         "draws": 0,
-        "score": 26.7,
+        "score": 33.6,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 15,
+        "rank": 10,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/385472789.847027f8.200x200o.e666266a0cf1.jpg",
         "displayName": "Thrillpillgilljill"
       },
       {
-        "username": "demon-25-08",
-        "ratingChange": 107,
-        "games": 3,
-        "wins": 2,
+        "username": "gamerxsuru",
+        "ratingChange": 125,
+        "games": 7,
+        "wins": 6,
         "losses": 1,
         "draws": 0,
-        "score": 26.7,
+        "score": 32.9,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 16,
+        "rank": 11,
+        "avatar": null
+      },
+      {
+        "username": "dreetadhar",
+        "ratingChange": 156,
+        "games": 4,
+        "wins": 2,
+        "losses": 2,
+        "draws": 0,
+        "score": 32.5,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 12,
+        "avatar": null
+      },
+      {
+        "username": "demon-25-08",
+        "ratingChange": 107,
+        "games": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "score": 32.1,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 13,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/582485512.c584924b.200x200o.25420945de4a.jpg",
         "displayName": "꧁༺ धर्मो रक्षति रक्षितः ༻꧂"
       },
       {
-        "username": "gaston_85",
-        "ratingChange": 108,
-        "games": 5,
-        "wins": 3,
-        "losses": 1,
+        "username": "celvagio",
+        "ratingChange": 144,
+        "games": 2,
+        "wins": 1,
+        "losses": 0,
         "draws": 1,
-        "score": 26.5,
+        "score": 30.5,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 17,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/17601096.82429720.200x200o.60a4b3950d16.jpg",
-        "displayName": "Angel Jose Gaston Davia"
-      },
-      {
-        "username": "tushkii02",
-        "ratingChange": 55,
-        "games": 28,
-        "wins": 15,
-        "losses": 13,
-        "draws": 0,
-        "score": 25.5,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 18,
-        "avatar": null
+        "rank": 14,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/498458081.9719a97a.200x200o.e31b371b98a9.jpg"
       },
       {
         "username": "anurag7906443636",
@@ -308,36 +257,11 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 24.4,
+        "score": 26.7,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 19,
+        "rank": 15,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/474886436.02585d50.200x200o.b001841543c8.jpg",
         "displayName": "The honoured one"
-      },
-      {
-        "username": "shevinperer",
-        "ratingChange": 103,
-        "games": 7,
-        "wins": 3,
-        "losses": 4,
-        "draws": 0,
-        "score": 23.8,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 20,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/463741558.d7dcff96.200x200o.e4fb370397e7.jpg",
-        "displayName": "best speed"
-      },
-      {
-        "username": "soham17000",
-        "ratingChange": 14,
-        "games": 40,
-        "wins": 22,
-        "losses": 16,
-        "draws": 2,
-        "score": 23.8,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 21,
-        "avatar": null
       },
       {
         "username": "solar_witch",
@@ -346,9 +270,9 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 23.7,
+        "score": 25.9,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 22,
+        "rank": 16,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/462482186.c529c8a5.200x200o.be636339fafe.jpg"
       },
       {
@@ -358,45 +282,59 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 23.5,
+        "score": 25.7,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 23,
+        "rank": 17,
         "avatar": null
       },
       {
-        "username": "0307mik",
-        "ratingChange": 40,
-        "games": 6,
-        "wins": 6,
-        "losses": 0,
-        "draws": 0,
-        "score": 22.9,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 24,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/522926585.760e8923.200x200o.281144536977.png"
-      },
-      {
-        "username": "dreetadhar",
-        "ratingChange": 155,
-        "games": 0,
-        "wins": 0,
-        "losses": 0,
-        "draws": 0,
-        "score": 22.7,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 25,
-        "avatar": null
-      },
-      {
-        "username": "prime_real_madrid",
-        "ratingChange": -14,
-        "games": 42,
-        "wins": 23,
-        "losses": 18,
+        "username": "icelandair71",
+        "ratingChange": 108,
+        "games": 15,
+        "wins": 8,
+        "losses": 6,
         "draws": 1,
-        "score": 22.3,
+        "score": 25.4,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 26,
+        "rank": 18,
+        "avatar": null
+      },
+      {
+        "username": "sghirlag",
+        "ratingChange": 120,
+        "games": 10,
+        "wins": 4,
+        "losses": 6,
+        "draws": 0,
+        "score": 25.3,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 19,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/522742255.7c89e7bc.200x200o.6bc8509e549a.jpg",
+        "displayName": "Sghir Laagoubi"
+      },
+      {
+        "username": "gaston_85",
+        "ratingChange": 114,
+        "games": 7,
+        "wins": 3,
+        "losses": 4,
+        "draws": 0,
+        "score": 24.7,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 20,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/17601096.82429720.200x200o.60a4b3950d16.jpg",
+        "displayName": "Angel Jose Gaston Davia"
+      },
+      {
+        "username": "natalia_lubicka777",
+        "ratingChange": 59,
+        "games": 1,
+        "wins": 1,
+        "losses": 0,
+        "draws": 0,
+        "score": 24.4,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 21,
         "avatar": null
       },
       {
@@ -406,169 +344,135 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 22.2,
+        "score": 24.3,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 27,
+        "rank": 22,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/585137578.0104b776.200x200o.e8968190dffc.jpg",
         "displayName": "Xx Tripathi"
       },
       {
-        "username": "gamerxsuru",
-        "ratingChange": 84,
-        "games": 9,
-        "wins": 4,
-        "losses": 5,
-        "draws": 0,
-        "score": 22,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 28,
-        "avatar": null
-      },
-      {
-        "username": "soulmonarch_7781",
-        "ratingChange": 0,
-        "games": 38,
-        "wins": 22,
-        "losses": 12,
-        "draws": 4,
-        "score": 21.5,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 29,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/511084053.dbd44fc8.200x200o.79c2af7f6de6.jpg"
-      },
-      {
-        "username": "fischer_incarnated",
-        "ratingChange": 146,
-        "games": 0,
-        "wins": 0,
-        "losses": 0,
-        "draws": 0,
-        "score": 21.3,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 30,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/536947485.f30b0dc0.200x200o.3f1e27fbb4f7.jpg"
-      },
-      {
-        "username": "elomagnifico",
-        "ratingChange": 38,
+        "username": "chetarth_legend",
+        "ratingChange": 55,
         "games": 1,
         "wins": 1,
         "losses": 0,
         "draws": 0,
-        "score": 20.9,
+        "score": 23.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 31,
+        "rank": 23,
         "avatar": null
       },
       {
-        "username": "trimitziosp7",
-        "ratingChange": 37,
-        "games": 1,
-        "wins": 1,
-        "losses": 0,
-        "draws": 0,
-        "score": 20.7,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 32,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/36399258.7834e2ed.200x200o.ff7e27610f93.jpg",
-        "displayName": "Petros Trimitzios"
-      },
-      {
-        "username": "18chiku28",
-        "ratingChange": 58,
-        "games": 6,
-        "wins": 4,
-        "losses": 2,
-        "draws": 0,
-        "score": 20.5,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 33,
-        "avatar": null
-      },
-      {
-        "username": "maikaluna2920",
-        "ratingChange": 83,
-        "games": 2,
-        "wins": 1,
-        "losses": 0,
-        "draws": 1,
-        "score": 20.3,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 34,
-        "avatar": null
-      },
-      {
-        "username": "rejoice_05",
-        "ratingChange": 39,
-        "games": 25,
-        "wins": 10,
-        "losses": 12,
-        "draws": 3,
-        "score": 20.1,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 35,
-        "avatar": null
-      },
-      {
-        "username": "julianv201",
-        "ratingChange": 31,
-        "games": 1,
-        "wins": 1,
-        "losses": 0,
-        "draws": 0,
-        "score": 19.9,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 36,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/526567579.aa6bf910.200x200o.5b97712d282f.png"
-      },
-      {
-        "username": "yokasha89",
-        "ratingChange": 80,
-        "games": 2,
-        "wins": 1,
+        "username": "myself_dodge",
+        "ratingChange": 75,
+        "games": 4,
+        "wins": 3,
         "losses": 1,
         "draws": 0,
-        "score": 19.9,
+        "score": 23.3,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 37,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/392155563.ba2d4c08.200x200o.1f7a638eb3e6.png",
-        "displayName": "Arise 💀💀"
+        "rank": 24,
+        "avatar": null
       },
       {
-        "username": "agatearc",
-        "ratingChange": 46,
-        "games": 7,
-        "wins": 5,
+        "username": "jeetbhakat",
+        "ratingChange": 98,
+        "games": 4,
+        "wins": 2,
         "losses": 2,
         "draws": 0,
-        "score": 19.8,
+        "score": 23.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 38,
-        "avatar": null
+        "rank": 25,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/262040743.2183d463.200x200o.3a83cbc8b353.jpg"
+      },
+      {
+        "username": "manuxadrezpro",
+        "ratingChange": 87,
+        "games": 17,
+        "wins": 10,
+        "losses": 5,
+        "draws": 2,
+        "score": 22.9,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 26,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/467278488.e8132976.200x200o.f5172ece687c.jpg",
+        "displayName": "Manuel Gomes"
       },
       {
         "username": "hiyoulittle",
-        "ratingChange": 56,
-        "games": 9,
-        "wins": 5,
-        "losses": 4,
+        "ratingChange": 80,
+        "games": 20,
+        "wins": 13,
+        "losses": 7,
         "draws": 0,
-        "score": 19.5,
+        "score": 22.7,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 39,
+        "rank": 27,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/374985519.06943171.200x200o.ee6054be23b8.png",
         "displayName": "♝ 𝔸𝕣𝕛𝕠"
       },
       {
-        "username": "abhi_playzz08",
-        "ratingChange": 63,
-        "games": 12,
-        "wins": 5,
-        "losses": 7,
+        "username": "fredu",
+        "ratingChange": 101,
+        "games": 5,
+        "wins": 2,
+        "losses": 3,
         "draws": 0,
-        "score": 19.5,
+        "score": 22.2,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 40,
+        "rank": 28,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/60206914.f8bca2a7.200x200o.74576b742989.png",
+        "displayName": "Alfredo Gonçalves"
+      },
+      {
+        "username": "yokasha89",
+        "ratingChange": 80,
+        "games": 8,
+        "wins": 5,
+        "losses": 3,
+        "draws": 0,
+        "score": 22.2,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 29,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/392155563.ba2d4c08.200x200o.1f7a638eb3e6.png",
+        "displayName": "Arise 💀💀"
+      },
+      {
+        "username": "c4pta1nw",
+        "ratingChange": 91,
+        "games": 2,
+        "wins": 1,
+        "losses": 1,
+        "draws": 0,
+        "score": 22.1,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 30,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/24297010.fa8bdca1.200x200o.23df00b6f6f4.jpg"
+      },
+      {
+        "username": "rexsaurs",
+        "ratingChange": 104,
+        "games": 6,
+        "wins": 2,
+        "losses": 4,
+        "draws": 0,
+        "score": 21.7,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 31,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/122345234.674c44c5.200x200o.10caa8fa7375.jpg",
+        "displayName": "Shivam Khandelwal"
+      },
+      {
+        "username": "subhdeepaarya2014",
+        "ratingChange": 38,
+        "games": 2,
+        "wins": 2,
+        "losses": 0,
+        "draws": 0,
+        "score": 21.1,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 32,
         "avatar": null
       },
       {
@@ -578,119 +482,217 @@
         "wins": 0,
         "losses": 0,
         "draws": 0,
-        "score": 19,
+        "score": 20.8,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 41,
+        "rank": 33,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/504853571.d48a62b7.200x200o.c4902d9aa6ab.jpg"
       },
       {
-        "username": "titanchessoh",
-        "ratingChange": 129,
-        "games": 0,
-        "wins": 0,
-        "losses": 0,
+        "username": "gm-anshh",
+        "ratingChange": 78,
+        "games": 2,
+        "wins": 1,
+        "losses": 1,
         "draws": 0,
-        "score": 18.9,
+        "score": 20,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 42,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/602801696.b9fe4b39.200x200o.f108761e897a.png"
-      },
-      {
-        "username": "myself_dodge",
-        "ratingChange": 75,
-        "games": 5,
-        "wins": 2,
-        "losses": 2,
-        "draws": 1,
-        "score": 18.6,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 43,
-        "avatar": null
+        "rank": 34,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/467641736.a52d2155.200x200o.f23bfd1af11d.png"
       },
       {
         "username": "silentkiller650",
-        "ratingChange": 52,
-        "games": 5,
-        "wins": 3,
-        "losses": 2,
+        "ratingChange": 60,
+        "games": 3,
+        "wins": 2,
+        "losses": 1,
         "draws": 0,
-        "score": 18.3,
+        "score": 19.6,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 44,
+        "rank": 35,
         "avatar": "https://images.chesscomfiles.com/uploads/v1/user/481969185.62c8346a.200x200o.55ff1d5427a1.png",
         "displayName": "サルタク"
       },
       {
-        "username": "zoe_hayes",
-        "ratingChange": 20,
+        "username": "1yummy_chess",
+        "ratingChange": 73,
+        "games": 8,
+        "wins": 4,
+        "losses": 2,
+        "draws": 2,
+        "score": 19.2,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 36,
+        "avatar": null,
+        "displayName": "Vineet Yadav"
+      },
+      {
+        "username": "ittd9v",
+        "ratingChange": 117,
+        "games": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "score": 18.7,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 37,
+        "avatar": null
+      },
+      {
+        "username": "ismael_hazard",
+        "ratingChange": 19,
+        "games": 3,
+        "wins": 3,
+        "losses": 0,
+        "draws": 0,
+        "score": 18.1,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 38,
+        "avatar": null
+      },
+      {
+        "username": "brise_todesangel",
+        "ratingChange": 112,
+        "games": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "score": 17.9,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 39,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/592223224.e6194f2b.200x200o.92e6c8ffc019.jpg",
+        "displayName": "Reeya~♡"
+      },
+      {
+        "username": "nopro-gaming",
+        "ratingChange": 111,
+        "games": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "score": 17.7,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 40,
+        "avatar": null
+      },
+      {
+        "username": "0307mik",
+        "ratingChange": 56,
+        "games": 16,
+        "wins": 9,
+        "losses": 7,
+        "draws": 0,
+        "score": 17.5,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 41,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/522926585.760e8923.200x200o.281144536977.png"
+      },
+      {
+        "username": "darshkumar5",
+        "ratingChange": 46,
+        "games": 3,
+        "wins": 2,
+        "losses": 1,
+        "draws": 0,
+        "score": 17.4,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 42,
+        "avatar": null
+      },
+      {
+        "username": "rishabh_bajpa1",
+        "ratingChange": 55,
+        "games": 9,
+        "wins": 5,
+        "losses": 4,
+        "draws": 0,
+        "score": 17.2,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 43,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/481155156.c6473432.200x200o.e310704d0b31.jpg",
+        "displayName": "Rishabh Bajpai"
+      },
+      {
+        "username": "bendaouch-abderrahmane",
+        "ratingChange": 58,
+        "games": 18,
+        "wins": 9,
+        "losses": 9,
+        "draws": 0,
+        "score": 16.9,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 44,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/483962229.039d921e.200x200o.7921d542f052.jpg",
+        "displayName": "Abderrahmane Bendaouch"
+      },
+      {
+        "username": "titanchessoh",
+        "ratingChange": 105,
+        "games": 3,
+        "wins": 0,
+        "losses": 3,
+        "draws": 0,
+        "score": 16.8,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 45,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/602801696.b9fe4b39.200x200o.f108761e897a.png"
+      },
+      {
+        "username": "jazzworld",
+        "ratingChange": 105,
+        "games": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "score": 16.8,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 46,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/360941737.f6879312.200x200o.563581a1ea02.jpg"
+      },
+      {
+        "username": "yhwss",
+        "ratingChange": 104,
+        "games": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "score": 16.6,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 47,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/200480981.950be679.200x200o.1d031a9c93ac.jpg"
+      },
+      {
+        "username": "shevinperer",
+        "ratingChange": 103,
+        "games": 0,
+        "wins": 0,
+        "losses": 0,
+        "draws": 0,
+        "score": 16.5,
+        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
+        "rank": 48,
+        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/463741558.d7dcff96.200x200o.e4fb370397e7.jpg",
+        "displayName": "best speed"
+      },
+      {
+        "username": "farid28marzougi",
+        "ratingChange": 9,
         "games": 1,
         "wins": 1,
         "losses": 0,
         "draws": 0,
-        "score": 18.3,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 45,
-        "avatar": null
-      },
-      {
-        "username": "manuxadrezpro",
-        "ratingChange": 47,
-        "games": 3,
-        "wins": 2,
-        "losses": 0,
-        "draws": 1,
-        "score": 17.9,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 46,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/467278488.e8132976.200x200o.f5172ece687c.jpg",
-        "displayName": "Manuel Gomes"
-      },
-      {
-        "username": "witty_moonlight",
-        "ratingChange": 46,
-        "games": 7,
-        "wins": 4,
-        "losses": 3,
-        "draws": 0,
-        "score": 17.7,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 47,
-        "avatar": null
-      },
-      {
-        "username": "krishnafuge",
-        "ratingChange": 22,
-        "games": 19,
-        "wins": 10,
-        "losses": 7,
-        "draws": 2,
-        "score": 17.5,
-        "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
-        "rank": 48,
-        "avatar": "https://images.chesscomfiles.com/uploads/v1/user/394065665.8967d4e4.200x200o.8e874feec2d2.png",
-        "displayName": "SANTOSH FUGE"
-      },
-      {
-        "username": "mohitsingh300404",
-        "ratingChange": null,
-        "games": 27,
-        "wins": 15,
-        "losses": 12,
-        "draws": 0,
-        "score": 17.4,
+        "score": 16.4,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 49,
-        "avatar": null,
-        "displayName": "mohit Singh"
+        "avatar": null
       },
       {
-        "username": "virat18_og",
-        "ratingChange": null,
-        "games": 7,
-        "wins": 7,
+        "username": "tusharsharma240106",
+        "ratingChange": 7,
+        "games": 1,
+        "wins": 1,
         "losses": 0,
         "draws": 0,
-        "score": 17.4,
+        "score": 16.1,
         "scoreBasis": "rating progress 50% · game activity 35% · game win rate 15%",
         "rank": 50,
         "avatar": null
@@ -701,12 +703,12 @@
     "record": {
       "wins": 7,
       "losses": 0,
-      "draws": 14
+      "draws": 15
     },
     "totals": {
-      "registered": 6,
+      "registered": 5,
       "inProgress": 8,
-      "finished": 34
+      "finished": 35
     },
     "matches": [
       {
@@ -790,16 +792,6 @@
         "url": null
       },
       {
-        "id": "https://api.chess.com/pub/match/5017506",
-        "name": "Final 3 days on clock| Week 4 Daliy chess ",
-        "opponent": "krillion",
-        "startTime": 1798217940,
-        "endTime": null,
-        "timeClass": "daily",
-        "status": "registered",
-        "url": null
-      },
-      {
         "id": "https://api.chess.com/pub/match/5015622",
         "name": "NKT WINTER CASABLANCA MATCHUP",
         "opponent": "promote-to-king",
@@ -858,68 +850,68 @@
       "name": null,
       "fetchedAt": "2026-12-25T06:22:38.812Z"
     },
+    "szachowaformula1": {
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/503009123.421a6dbc.200x200o.733497af4096.jpg",
+      "name": null,
+      "fetchedAt": "2026-12-24T23:02:51.102Z"
+    },
     "starktv": {
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/89538640.a4200477.200x200o.f565fa284038.jpeg",
       "name": null,
       "fetchedAt": "2026-12-19T21:27:28.967Z"
-    },
-    "chrissroodrriggance": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
-      "name": null,
-      "fetchedAt": "2026-12-23T23:11:47.231Z"
-    },
-    "yaseaka": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/340719075.1540e082.200x200o.09ee5e8a7834.jpg",
-      "name": "Yashika",
-      "fetchedAt": "2026-12-25T14:05:36.892Z"
-    },
-    "karandasari": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/363045461.f0bf1607.200x200o.25e387e06c0d.jpg",
-      "name": "Karan Dasari",
-      "fetchedAt": "2026-12-24T14:05:01.868Z"
-    },
-    "celvagio": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/498458081.9719a97a.200x200o.e31b371b98a9.jpg",
-      "name": null,
-      "fetchedAt": "2026-12-25T14:05:36.892Z"
-    },
-    "sghirlag": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/522742255.7c89e7bc.200x200o.6bc8509e549a.jpg",
-      "name": "Sghir Laagoubi",
-      "fetchedAt": "2026-12-24T14:05:01.868Z"
     },
     "jokerxharleyxidols": {
       "avatar": "https://images.chesscomfiles.com/uploads/v1/user/469499090.63d3e11c.200x200o.546cbacfa99e.jpg",
       "name": null,
       "fetchedAt": "2026-12-19T12:27:50.162Z"
     },
-    "rexsaurs": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/122345234.674c44c5.200x200o.10caa8fa7375.jpg",
-      "name": "Shivam Khandelwal",
-      "fetchedAt": "2026-12-21T05:51:26.053Z"
+    "mitros1973": {
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/10458924.0a1aa35a.200x200o.c8987fd0c31d.jpg",
+      "name": "Mitros Tziavaras",
+      "fetchedAt": "2026-12-25T23:01:41.539Z"
     },
-    "szachowaformula1": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/503009123.421a6dbc.200x200o.733497af4096.jpg",
+    "chrissroodrriggance": {
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/445345162.83c8c21f.200x200o.53aea7530a2b.jpg",
       "name": null,
+      "fetchedAt": "2026-12-23T23:11:47.231Z"
+    },
+    "fischer_incarnated": {
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/536947485.f30b0dc0.200x200o.3f1e27fbb4f7.jpg",
+      "name": null,
+      "fetchedAt": "2026-12-23T23:11:47.231Z"
+    },
+    "karandasari": {
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/363045461.f0bf1607.200x200o.25e387e06c0d.jpg",
+      "name": "Karan Dasari",
+      "fetchedAt": "2026-12-24T14:05:01.868Z"
+    },
+    "jemspotter": {
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/302319343.e8ee0f9d.200x200o.2c5e59cc7414.jpg",
+      "name": "easy tech",
       "fetchedAt": "2026-12-24T23:02:51.102Z"
     },
-    "emir_yoel": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/202119843.e5f71caf.200x200o.4deda839907f.jpg",
-      "name": null,
-      "fetchedAt": "2026-12-25T06:22:38.812Z"
+    "sandeeplamichhane-nepal": {
+      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/385472789.847027f8.200x200o.e666266a0cf1.jpg",
+      "name": "Thrillpillgilljill",
+      "fetchedAt": "2026-12-20T05:15:22.008Z"
     },
-    "fredu": {
-      "avatar": "https://images.chesscomfiles.com/uploads/v1/user/60206914.f8bca2a7.200x200o.74576b742989.png",
-      "name": "Alfredo Gonçalves",
+    "gamerxsuru": {
+      "avatar": null,
+      "name": null,
       "fetchedAt": "2026-12-19T21:27:28.967Z"
+    },
+    "dreetadhar": {
+      "avatar": null,
+      "name": null,
+      "fetchedAt": "2026-12-23T23:11:47.231Z"
     }
   },
   "clubInsights": {
-    "periodDays": 45,
-    "gamesPlayed": 250449,
+    "periodDays": 46,
+    "gamesPlayed": 258466,
     "avgRatingChange": 0,
-    "memberGrowth": 70,
-    "activeMembers": 183,
+    "memberGrowth": 71,
+    "activeMembers": 187,
     "series": [
       {
         "date": "2026-11-11",
@@ -1187,8 +1179,8 @@
       },
       {
         "date": "2026-12-25",
-        "games": 250449,
-        "memberCount": 983,
+        "games": 258466,
+        "memberCount": 984,
         "avgRating": 958
       }
     ]
